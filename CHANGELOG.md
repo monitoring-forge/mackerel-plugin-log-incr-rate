@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.0.14](https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/compare/v0.0.13...v0.0.14) - 2026-12-07
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/35
+- go: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/36
+- go: bump golang.org/x/sys from 0.49.0 to 0.50.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/38
+- ci: bump actions/setup-go from 7.0.0 to 7.1.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/39
+- ci: bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/40
+
 ## [v0.0.13](https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/compare/v0.0.12...v0.0.13) - 2026-11-04
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/16
