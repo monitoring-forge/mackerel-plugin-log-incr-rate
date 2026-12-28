@@ -82,3 +82,13 @@ rate = (対象ログの1秒あたり平均増加行数) / (基準ログの1秒�
 ```
 
 基準ログの増加行数が 0 の場合、`rate` は出力されません。
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-log-incr-rate_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-log-incr-rate
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
