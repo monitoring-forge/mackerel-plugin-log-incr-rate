@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/compare/v0.0.14...v0.0.15) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/48
+
 ## [v0.0.14](https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/compare/v0.0.13...v0.0.14) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-incr-rate/pull/35
